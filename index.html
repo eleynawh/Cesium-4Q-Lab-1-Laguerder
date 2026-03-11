@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Grocery Checkout</title>
+
+        <meta charset="UTF-8">
+        <meta name="author" content="Eleina Laguerder">
+        <meta name="viewport"
+            content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <form name="checkout-form" action="checkout.html" onsubmit="return validateForm()">
+
+            <h3>Welcome to the shop!</h3>
+
+            <label for="buyer">Buyer name:</label>
+            <input type="text" name="buyer" id="buyer" required>
+
+            <h4>What would you like to purchase?</h4>
+
+            <label for="purchaseApples">Apples:</label>
+            <input type="number" name="purchaseApples" id="purchaseApples" required min="0" max="100">
+
+            <br><br>
+
+            <label for="purchaseBananas">Bananas:</label>
+            <input type="number" name="purchaseBananas" id="purchaseBananas" required min="0" max="100">
+
+            <br><br>
+
+            <label for="purchaseGrapes">Grapes:</label>
+            <input type="number" name="purchaseGrapes" id="purchaseGrapes" required min="0" max="100">
+
+
+            <h4>How much money do you have?</h4>
+
+            <label for="paymentMoney">Amount:</label>
+            <input type="number" name="paymentMoney" id="paymentMoney" required min="0" max="10000" step="0.01">
+
+            <br><br>
+
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+        
+        </form>
+
+        <script src="index.js"></script>
+    </body>
+</html>
